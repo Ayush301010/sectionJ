@@ -138,7 +138,8 @@ If you like this project:
 ### 🎉 Happy Contributing!
 
 Open source grows because of people like **you** ❤️
-This is ayush kumar
+This is vaishnavi rajpoot
+
 
 ---
 
