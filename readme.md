@@ -138,7 +138,7 @@ If you like this project:
 ### 🎉 Happy Contributing!
 
 Open source grows because of people like **you** ❤️
-This is ayush kumar
+This is ayush kumar (he teachs me Full Stack and I am from Section J)
 
 ---
-
+# ~~WHITE DEVIL~~
